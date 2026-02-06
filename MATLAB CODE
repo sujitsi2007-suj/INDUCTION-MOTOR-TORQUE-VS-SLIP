@@ -1,0 +1,12 @@
+clc;
+clear;
+
+s = 0:0.01:1;          
+T = (s)./(0.1 + s.^2); 
+
+plot(s, T);
+grid on;
+
+xlabel('Slip');
+ylabel('Torque');
+title('Induction Motor Torque vs Slip');
